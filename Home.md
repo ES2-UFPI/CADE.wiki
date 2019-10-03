@@ -13,3 +13,4 @@ O aplicativo CADÊ faz uso da localização e do perfil de seus usuários para f
 
 ### Acompanhe o desenvolvimento
 * Documento de especificação: https://docs.google.com/document/d/1pdkzSDCiIyMzjvnpQwakWRk35uTO2JJ86sQaZrirlNo/edit?usp=sharing
+* 30/09/2019 - A equipe decidiu alterar a tecnologia de backend para Firebase
