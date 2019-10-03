@@ -14,22 +14,13 @@
 * [Consuming api](https://www.freecodecamp.org/news/how-to-build-your-first-ionic-4-app-with-api-calls-f6ea747dc17a/)
 * [Local Persistence](https://ionicframework.com/docs/building/storage)
 
-## Setting up Springboot
+## Setting up Firebase
 ### Enviroment & Hello World
-* [Install Maven](https://maven.apache.org/download.cgi)
-* [Create a project](https://start.spring.io/)
-  * Web, DevTools, RestRepositories, sqlDriver
-* Create class:
+* [Install Plugin AngularFire](https://github.com/angular/angularfire2)
+* [Setup your firebase account and create a project](https://console.firebase.google.com/)
+* [Integrate your app with firebase](https://github.com/angular/angularfire2/blob/master/docs/install-and-setup.md)
 
-      @RestController
-      public class HelloController {
-
-         @RequestMapping("/")
-         public String index() {
-            return "Hello World";
-         }
-      }
-* Run as a normal java application
-
-### Database Integration
-* [MySql Example](https://spring.io/guides/gs/accessing-data-mysql/)
+### Useful Stuff
+* [Database](https://github.com/angular/angularfire2/blob/master/docs/firestore/documents.md)
+* [Authentication](https://github.com/angular/angularfire2/blob/master/docs/auth/getting-started.md)
+* [Local Storage](https://github.com/angular/angularfire2/blob/master/docs/storage/storage.md)
