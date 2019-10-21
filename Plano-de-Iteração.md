@@ -54,6 +54,17 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 ## Sprint Retrospective
 
 ### Problemas
-
+ - Houve uma interdependência muito grande entre as issues definidas o que gerou prejuízos para a produtividade da equipe
 
 ### Ações
+ - Tentar definir as issues de maneira modular e independente ao máximo, e estabelecer breakpoints nos quais a equipe deve chegar para a continuação do desenvolvimento
+
+## Avaliação
+
+| Nome              | Nota        |
+| ----------------- | ----------- |
+| Anderson G Moura  | 1.2 |
+| Rodrigo de Brito  | 0.9 |
+| Luiz Guilherme    | 0.9 |
+
+# 2ª Iteração
