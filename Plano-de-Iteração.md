@@ -68,3 +68,64 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 | Luiz Guilherme    | 0.9 |
 
 # 2ª Iteração
+
+## Informações básicas
+
+| Descrição          | Valor      |
+| ------------------ | ---------- |
+| Número da iteração | 2          |
+| Data de Início     | 23/10/2019 |
+| Data de Término    | 06/11/2019 |
+| Total de Pontos    | 24 pontos  |
+| Duração            | 15 dias    |
+
+## Pápeis
+
+Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá o papel de avaliar os código que possívelmente irão para a branch master.
+
+| Papel                     | Nome              | Github      |
+| ------------------------- | ----------------- | ----------- |
+| Desenvolvedor             | Anderson G Moura  | @LeGorge    |
+| Desenvolvedor e avaliador | Rodrigo de Brito  | @rodrigodz1 |
+| Desenvolvedor             | Luiz Guilherme    | @LuizGST    |
+
+## História planejada
+
+| Iteração | Caso de Uso                                                        | Pontos | Responsável               | Finalizada                |
+| -------- | ------------------------------------------------------------------ | ------ | ------------------------- | ------------------------- |
+| 2ª       | Cadastro de Anunciante                                             | 7      | @LuizGST, @LeGorge        | <ul><li>[ ] Não</li></ul> |
+| 2ª       | Alteração do Cadastro do Anunciante                                | 4      | @rodrigodz1, @LeGorge     | <ul><li>[ ] Não</li></ul> |
+| 2ª       | Autenticação do Anunciante                                         | 6      | @rodrigodz1, @LeGorge     | <ul><li>[ ] Não</li></ul> |
+| 2ª       | Adicionar geolocalização do Anúncio                                | 7      | @LeGorge                  | <ul><li>[ ] Não</li></ul> |
+
+## Sprint Review
+
+### Planejado
+
+- Cadastro de Anunciante
+- Alteração do Cadastro do Anunciante
+- Autenticação do Anunciante
+- Adicionar geolocalização do Anúncio
+
+### Implementado
+
+- 
+- 
+- 
+-
+
+## Sprint Retrospective
+
+### Problemas
+ - 
+
+### Ações
+ - 
+
+## Avaliação
+
+| Nome              | Nota        |
+| ----------------- | ----------- |
+| Anderson G Moura  |     |
+| Rodrigo de Brito  |     |
+| Luiz Guilherme    |     |
