@@ -3,6 +3,7 @@
 | Data       | Versão | Descrição                                                                                       | Ator                         |
 | ---------- | ------ | ----------------------------------------------------------------------------------------------- | ---------------------------- |
 | 02/10/2019 | 1.0    | Definição da primeira iteração                                                                  | Anderson Guimarães Moura     |
+| 23/10/2019 | 2.0    | Definição da segunda iteração                                                                  | Rodrigo de Brito      |
 
 # 1ª Iteração
 
