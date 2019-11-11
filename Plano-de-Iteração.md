@@ -123,7 +123,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
  - Ainda um pouco de dependência entre as issues
 
 ### Ações
- - Tentar estabelecer o máximo possível de independência entre as Issues, ter as Issues que podem gerar dependência a outras Issues como foco principal do Sprint, caso houver dependência: a cada reunião fazer uma relação sobre o quão próxima a dependência está de se concluir
+ - Tentar estabelecer o mínimo possível de independência entre as Issues, ter as Issues que podem gerar dependência a outras Issues como foco principal do Sprint, caso houver dependência: a cada reunião fazer uma relação sobre o quão próxima a dependência está de se concluir
 
 ## Avaliação
 
