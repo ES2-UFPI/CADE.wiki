@@ -110,18 +110,20 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 
 ### Implementado
 
-- 
-- 
-- 
--
+- Cadastro de Anunciante
+- Adicionar Geolocalização do Anúncio
+- Adicionado Portal do Anunciante, onde pode ser visualizado e editado os anúncios inseridos pelo anunciante
+- Novo formato de botões
+- Integração Contínua
 
 ## Sprint Retrospective
 
 ### Problemas
- - 
+ - A Integração Contínua demandou muito tempo e certas vezes foi uma barreira na evolução do projeto
+ - Ainda um pouco de dependência entre as issues
 
 ### Ações
- - 
+ - Tentar estabelecer o máximo possível de independência entre as Issues, ter as Issues que podem gerar dependência a outras Issues como foco principal do Sprint, caso houver dependência: a cada reunião fazer uma relação sobre o quão próxima a dependência está de se concluir
 
 ## Avaliação
 
