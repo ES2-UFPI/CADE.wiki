@@ -94,10 +94,10 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 
 | Iteração | Caso de Uso                                                        | Pontos | Responsável               | Finalizada                |
 | -------- | ------------------------------------------------------------------ | ------ | ------------------------- | ------------------------- |
-| 2ª       | Cadastro de Anunciante                                             | 6      | @rodrigodz1, @LuizGST     | <ul><li>[ ] Não</li></ul> |
+| 2ª       | Cadastro de Anunciante                                             | 6      | @rodrigodz1, @LuizGST     | <ul><li>[x] Sim</li></ul> |
 | 2ª       | Alteração do Cadastro do Anunciante                                | 4      | @rodrigodz1               | <ul><li>[ ] Não</li></ul> |
 | 2ª       | Autenticação do Anunciante                                         | 6      | @LuizGST, @rodrigodz1     | <ul><li>[ ] Não</li></ul> |
-| 2ª       | Adicionar geolocalização do Anúncio                                | 8      | @LeGorge                  | <ul><li>[ ] Não</li></ul> |
+| 2ª       | Adicionar geolocalização do Anúncio                                | 8      | @LeGorge                  | <ul><li>[x] Sim</li></ul> |
 
 ## Sprint Review
 
