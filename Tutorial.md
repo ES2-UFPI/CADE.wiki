@@ -28,4 +28,4 @@
 ### Setting up Unit Testing
 The Angular CLI downloads and installs everything you need to test an Angular application with the Jasmine test framework.
 The project you create with the CLI is immediately ready to test.
-The [Angular](https://angular.io/guide/testing) and [Ionic Documentation](https://ionicframework.com/docs/building/testing) provides all the instructions needed.
+The [Angular](https://angular.io/guide/testing) and [Ionic Documentation](https://ionicframework.com/docs/building/testing), explain every aspect of testing, and provides all the instructions needed.
