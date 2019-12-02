@@ -161,10 +161,10 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 
 | Iteração | Caso de Uso                                                        | Pontos | Responsável               | Finalizada                |
 | -------- | ------------------------------------------------------------------ | ------ | ------------------------- | ------------------------- |
-| 1ª       | Encontrar anúncios por Geolocalização                              | 9      | @LeGorge                  | <ul><li>[] Sim</li></ul> |
-| 1ª       | Relatório dos anúncios                                             | 7      | @LeGorge                  | <ul><li>[] Sim</li></ul> |
-| 1ª       | Troca rápida de perfis                                             | 3      | @LuizGST                  | <ul><li>[] Sim</li></ul> |
-| 1ª       | Cadastro de usuário                                                | 4      | @LuizGST                  | <ul><li>[] Sim</li></ul> |
-| 1ª       | Adicionar imagem ao anúncio                                        | 3      | @LuizGST                  | <ul><li>[] Sim</li></ul> |
-| 1ª       | Dar Nota                                                           | 5      | @rodrigodz1               | <ul><li>[] Sim</li></ul> |
-| 1ª       | Adicionar Comentários                                              | 5      | @rodrigodz1               | <ul><li>[] Sim</li></ul> |
+| 1ª       | Encontrar anúncios por Geolocalização                              | 9      | @LeGorge                  | <ul><li></li></ul> |
+| 1ª       | Relatório dos anúncios                                             | 7      | @LeGorge                  | <ul><li></li></ul> |
+| 1ª       | Troca rápida de perfis                                             | 3      | @LuizGST                  | <ul><li></li></ul> |
+| 1ª       | Cadastro de usuário                                                | 4      | @LuizGST                  | <ul><li></li></ul> |
+| 1ª       | Adicionar imagem ao anúncio                                        | 3      | @LuizGST                  | <ul><li></li></ul> |
+| 1ª       | Dar Nota                                                           | 5      | @rodrigodz1               | <ul><li></li></ul> |
+| 1ª       | Adicionar Comentários                                              | 5      | @rodrigodz1               | <ul><li></li></ul> |
