@@ -134,3 +134,37 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 | Anderson G Moura  | 1.0 |
 | Rodrigo de Brito  | 1.0 |
 | Luiz Guilherme    | 1.0 |
+
+# 3ª Iteração
+
+## Informações básicas
+
+| Descrição          | Valor      |
+| ------------------ | ---------- |
+| Número da iteração | 3          |
+| Data de Início     | 20/11/2019 |
+| Data de Término    | 04/12/2019 |
+| Total de Pontos    | 36 pontos  |
+| Duração            | 15 dias    |
+
+## Pápeis
+
+Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá o papel de avaliar os código que possívelmente irão para a branch master.
+
+| Papel                     | Nome              | Github      |
+| ------------------------- | ----------------- | ----------- |
+| Desenvolvedor e avaliador | Anderson G Moura  | @LeGorge    |
+| Desenvolvedor             | Rodrigo de Brito  | @rodrigodz1 |
+| Desenvolvedor             | Luiz Guilherme    | @LuizGST    |
+
+## História planejada
+
+| Iteração | Caso de Uso                                                        | Pontos | Responsável               | Finalizada                |
+| -------- | ------------------------------------------------------------------ | ------ | ------------------------- | ------------------------- |
+| 1ª       | Encontrar anúncios por Geolocalização                              | 9      | @LeGorge                  | <ul><li>[] Sim</li></ul> |
+| 1ª       | Relatório dos anúncios                                             | 7      | @LeGorge                  | <ul><li>[] Sim</li></ul> |
+| 1ª       | Troca rápida de perfis                                             | 3      | @LuizGST                  | <ul><li>[] Sim</li></ul> |
+| 1ª       | Cadastro de usuário                                                | 4      | @LuizGST                  | <ul><li>[] Sim</li></ul> |
+| 1ª       | Adicionar imagem ao anúncio                                        | 3      | @LuizGST                  | <ul><li>[] Sim</li></ul> |
+| 1ª       | Dar Nota                                                           | 5      | @rodrigodz1               | <ul><li>[] Sim</li></ul> |
+| 1ª       | Adicionar Comentários                                              | 5      | @rodrigodz1               | <ul><li>[] Sim</li></ul> |
