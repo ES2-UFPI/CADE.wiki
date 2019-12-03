@@ -10,3 +10,14 @@ Entendeu-se que esse tipo de "storage" é despendioso quando comparado com a man
 
 ### Diagrama
 ![Proxy Diagram](http://yuml.me/ef3515dd.png)
+
+## Singleton
+
+### Modelo
+![Singleton diagram](https://sourcemaking.com/files/v2/content/patterns/singleton1.png)
+
+### Detalhes
+Decidiu-se criar uma classe que encapsule o acesso a lista de categorias utilizadas na criação de anúncios e perfis.
+
+### Diagrama
+![Proxy Diagram](http://yuml.me/0aea067e.png)
