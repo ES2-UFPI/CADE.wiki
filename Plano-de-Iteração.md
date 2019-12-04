@@ -211,6 +211,17 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 ### Story points
  Foram planjados um total de 81 story points, 65 queimados.
 
+Os principais casos de uso foram cobertos.
+
 ## Prós e contras do processo adotado
+### Prós
+- Desenvolvimento independente 
+### Contras
+- Conflito de idéias
+- Baixa comunicação
 ## Lições Aprendidas
+- Reuniões presenciais são necessárias 
+- Tentar maximizar o esforço de desenvolvimento no início do projeto
 ## Sugestões de Melhorias para a Disciplina
+- Começar o desenvolvimento mais cedo
+- Forçar um planejamento de story points maior do que a capacidade de queima prevista, nas primeiras iterações
