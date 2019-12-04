@@ -203,3 +203,9 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 | Anderson G Moura  | 1.4 |
 | Rodrigo de Brito  | 1.0 |
 | Luiz Guilherme    | 0.6 |
+
+#Produto final
+##Retrospectiva Geral
+##Prós e contras do processo adotado
+##Lições Aprendidas
+##Sugestões de Melhorias para a Disciplina
