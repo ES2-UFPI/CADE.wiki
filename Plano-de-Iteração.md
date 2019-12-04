@@ -4,6 +4,7 @@
 | ---------- | ------ | ----------------------------------------------------------------------------------------------- | ---------------------------- |
 | 02/10/2019 | 1.0    | Definição da primeira iteração                                                                  | Anderson Guimarães Moura     |
 | 23/10/2019 | 2.0    | Definição da segunda iteração                                                                  | Rodrigo de Brito      |
+| 20/11/2019 | 3.0    | Definição da terceira iteração                                                                  | Luiz Guilherme        |
 
 # 1ª Iteração
 
@@ -168,3 +169,37 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 | 1ª       | Adicionar imagem ao anúncio                                        | 3      | @LuizGST                  | <ul><li></li></ul> |
 | 1ª       | Dar Nota                                                           | 5      | @rodrigodz1               | <ul><li></li></ul> |
 | 1ª       | Adicionar Comentários                                              | 5      | @rodrigodz1               | <ul><li></li></ul> |
+
+## Sprint Review
+
+### Planejado
+
+- Encontrar anúncios por Geolocalização
+- Relatório dos anúncios 
+- Troca rápida de perfis
+- Cadastro de usuário 
+- Adicionar imagem ao anúncio 
+- Dar nota ao anúncio
+- Comentar o anúncio
+
+### Implementado
+
+- Encontrar anúncios por Geolocalização
+- Relatório dos anúncios
+- Design pattern: Proxy
+- Design pattern: Singleton
+
+
+## Sprint Retrospective
+
+### Problemas
+ - Dificuldades em disponibilizar tempo para as atividades
+ - Atividades diversas das desenvolvidas nos sprints anteriores, tornaram o processo mais vagaroso 
+
+## Avaliação
+
+| Nome              | Nota        |
+| ----------------- | ----------- |
+| Anderson G Moura  | 1.4 |
+| Rodrigo de Brito  | 1.0 |
+| Luiz Guilherme    | 0.6 |
