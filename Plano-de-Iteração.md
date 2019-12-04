@@ -154,9 +154,9 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 
 | Papel                     | Nome              | Github      |
 | ------------------------- | ----------------- | ----------- |
-| Desenvolvedor e avaliador | Anderson G Moura  | @LeGorge    |
+| Desenvolvedor             | Anderson G Moura  | @LeGorge    |
 | Desenvolvedor             | Rodrigo de Brito  | @rodrigodz1 |
-| Desenvolvedor             | Luiz Guilherme    | @LuizGST    |
+| Desenvolvedor e avaliador | Luiz Guilherme    | @LuizGST    |
 
 ## História planejada
 
