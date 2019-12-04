@@ -1,4 +1,4 @@
-# Histórico de revisões deste documento
+# # Histórico de revisões deste documento
 
 | Data       | Versão | Descrição                                                                                       | Ator                         |
 | ---------- | ------ | ----------------------------------------------------------------------------------------------- | ---------------------------- |
@@ -204,13 +204,13 @@ Todos os integrantes irão ter o papel de desenvolvedor e o líder também terá
 | Rodrigo de Brito  | 1.0 |
 | Luiz Guilherme    | 0.6 |
 
-#Produto final
-##Retrospectiva Geral
-###Issues
+# Produto final
+## Retrospectiva Geral
+### Issues
  foram 51 issues, das quais 45 foram fechadas, e 6 não foram finalizadas a tempo.
-###Story points
+### Story points
  Foram planjados um total de 81 story points, 65 queimados.
 
-##Prós e contras do processo adotado
-##Lições Aprendidas
-##Sugestões de Melhorias para a Disciplina
+## Prós e contras do processo adotado
+## Lições Aprendidas
+## Sugestões de Melhorias para a Disciplina
